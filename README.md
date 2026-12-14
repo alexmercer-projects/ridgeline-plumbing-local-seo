@@ -6,12 +6,12 @@ This is a concept demo. Ridgeline Plumbing is not a real company. The street add
 
 ## View it
 
-Live demo: https://alexmercer-projects.github.io/ridgeline-plumbing-local-seo/
+Live demo: https://alexmercerprojects.com/ridgeline-plumbing-local-seo/
 
 That page is the case study, with links to the before and after sites:
 
-- [Before](https://alexmercer-projects.github.io/ridgeline-plumbing-local-seo/before/)
-- [After](https://alexmercer-projects.github.io/ridgeline-plumbing-local-seo/after/)
+- [Before](https://alexmercerprojects.com/ridgeline-plumbing-local-seo/before/)
+- [After](https://alexmercerprojects.com/ridgeline-plumbing-local-seo/after/)
 
 Or open `docs/index.html` in a browser.
 
